@@ -7,15 +7,14 @@ const experiences = [
     title: "Software Engineer",
     company: "Amazon Web Services (RDS & Aurora)",
     period: "Nov 2024 – Present",
-    desc: "Work on the dataplane team, developing and optimizing high-scale API services and infrastructure components used by millions of AWS RDS and Aurora customers globally.",
-    highlight: "$6.5M annual savings — 70% faster builds — 12+ feature launches — Primary on-call for Sev2+",
+    desc: "Work on the dataplane team, building and optimizing the API services and infrastructure behind AWS RDS and Aurora. I love diving deep into distributed systems problems and making things work reliably at scale.",
     achievements: [
-      "Led migration of Aurora Platform Services from EC2 to ECS on Fargate with zero downtime, improving regional build speeds by 70% via full VPC migration using Route53 weighted routing",
-      "Integrated Application Load Balancer for cross-service load balancing and implemented certificate management through AWS ACM, improving security posture and simplifying TLS lifecycle operations",
-      "Led feature development for critical Postgres capabilities including Blue-Green Deployments, Logical Replication, and IAM Authentication, improving stability and enabling enterprise adoption",
-      "Identified and fixed service inefficiencies leading to 22% reduction in CPU utilization and estimated $6.5M annual savings in compute resource costs",
-      "Serve as Primary RDS Postgres On-Call for Sev2+ incidents (~20/month), handling live customer-impacting outages including global incidents from US-EAST-1",
-      "Improved Aurora MCP + Ops Console API integration, reducing onboarding time for new engineers by 30%",
+      "Led migration of Aurora Platform Services from EC2 to ECS on Fargate — full VPC migration using Route53 weighted routing with zero downtime",
+      "Integrated ALB for cross-service load balancing and implemented certificate management through AWS ACM",
+      "Own feature development for critical Postgres capabilities including Blue-Green Deployments, Logical Replication, and IAM Authentication",
+      "Found and fixed inefficiencies in internal services that significantly reduced compute costs",
+      "Serve as Primary RDS Postgres On-Call, debugging complex dataplane issues like IPTables misconfigurations and replication lag",
+      "Improved Aurora MCP + Ops Console API integration to streamline onboarding for new engineers",
     ],
     tech: ["Java", "Spring", "Rust", "Ruby", "Python", "AWS CDK", "ECS", "DynamoDB", "Route53"],
   },
@@ -23,13 +22,12 @@ const experiences = [
     title: "Founding Software Engineer",
     company: "VAmaze",
     period: "Sep 2023 – Nov 2024",
-    desc: "Built business intelligence dashboards, engineered ETL pipelines, and managed cloud deployments for a growing startup.",
-    highlight: "50% scalability increase — 60% fewer vulnerabilities — 35% faster deployments",
+    desc: "Joined early and wore many hats — built the BI dashboard from scratch, set up data pipelines, managed cloud infrastructure, and owned the security posture of the platform.",
     achievements: [
-      "Developed interactive BI dashboard leveraging React, Next.js, Redux, D3.js, and Chart.js for real-time data visualization and decision-making",
-      "Engineered ETL processes using Python and Apache NiFi, integrating multiple disparate data sources into a unified dashboard system",
-      "Managed cloud deployment on AWS (EC2, RDS, S3) with Docker and Kubernetes, enhancing system scalability by 50% and reducing deployment times by 35%",
-      "Implemented OAuth 2.0 security and conducted bi-monthly security audits with OpenVAS, achieving 60% decrease in vulnerability reports",
+      "Built an interactive BI dashboard with React, Next.js, Redux, D3.js, and Chart.js for real-time data visualization",
+      "Engineered ETL pipelines using Python and Apache NiFi, unifying multiple disparate data sources into a single dashboard",
+      "Managed cloud deployment on AWS with Docker and Kubernetes, handling scaling and reliability",
+      "Implemented OAuth 2.0 and ran bi-monthly security audits with OpenVAS to keep the platform secure",
     ],
     tech: ["React", "Next.js", "Redux", "D3.js", "Python", "Apache NiFi", "Docker", "Kubernetes", "AWS"],
   },
@@ -37,12 +35,11 @@ const experiences = [
     title: "Software Engineer Intern",
     company: "VAmaze",
     period: "May 2023 – Aug 2023",
-    desc: "Collaborated on machine learning projects, optimizing data preprocessing, model development, and predictive analytics.",
-    highlight: "40% faster data retrieval — 7.9% model accuracy improvement — 8.7% forecast accuracy gain",
+    desc: "Worked on machine learning projects focused on improving data processing and predictive analytics — got hooked on the intersection of systems engineering and ML.",
     achievements: [
-      "Implemented advanced caching strategies and database techniques, achieving 40% improvement in data retrieval speed for large datasets",
-      "Elevated model accuracy by 7.9% through hyperparameter tuning and cross-validation techniques",
-      "Optimized predictive models for critical business forecasts, achieving 8.7% increase in forecast accuracy",
+      "Implemented caching strategies and database optimizations to speed up data retrieval for large datasets",
+      "Improved model accuracy through hyperparameter tuning and cross-validation",
+      "Optimized predictive models for business forecasting, helping the team make better data-driven decisions",
     ],
     tech: ["Python", "TensorFlow", "Scikit-learn", "PostgreSQL", "ML"],
   },
@@ -77,9 +74,6 @@ export function Experience() {
               <p className="text-[0.88rem] text-muted-foreground leading-relaxed mb-3">
                 {exp.desc}
               </p>
-
-              {/* Key impact */}
-              <div className="impact-line mb-3">{exp.highlight}</div>
 
               {/* Achievements */}
               <ul className="space-y-1.5 mb-4">

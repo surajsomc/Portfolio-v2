@@ -8,7 +8,7 @@ export const resumeData = {
   location: "San Jose, California, United States",
 
   summary:
-    "Software Engineer at AWS working on the RDS & Aurora dataplane team, developing and optimizing high-scale API services and infrastructure components used by millions of AWS customers globally. Built services in Java (Spring), Python, Rust, and Ruby, contributing to over 12 customer-impacting feature launches. Strong background in distributed systems, cloud infrastructure, and high-scale backend services.",
+    "Software Engineer at AWS working on the RDS & Aurora dataplane team, developing and optimizing high-scale API services and infrastructure components used by millions of AWS customers globally. Built services in Java (Spring), Python, Rust, and Ruby, contributing to multiple customer-impacting feature launches. Strong background in distributed systems, cloud infrastructure, and high-scale backend services.",
 
   languages: ["English (Full Professional)", "Malayalam (Professional Working)", "Spanish (Limited Working)"],
 
@@ -21,7 +21,7 @@ export const resumeData = {
         "Led migration of Aurora Platform Services from EC2 to ECS on Fargate, improving regional build speeds by 70% via full VPC migration using Route53 weighted routing, and migrating DynamoDB, SWF, and CloudWatch components across cell accounts with zero downtime",
         "Integrated Application Load Balancer for cross-service load balancing and implemented certificate management through AWS ACM, improving security posture and simplifying TLS lifecycle operations",
         "Work on the dataplane team, developing and optimizing high-scale API services and infrastructure components used by millions of AWS RDS and Aurora customers globally",
-        "Built services in Java (Spring), Python, Rust, and Ruby, contributing to over 12 customer-impacting feature launches and multiple large-scale system refactors",
+        "Built services in Java (Spring), Python, Rust, and Ruby, contributing to multiple customer-impacting feature launches and multiple large-scale system refactors",
         "Led feature development for critical Postgres capabilities including Blue-Green Deployments, Logical Replication, and IAM Authentication",
         "Identified and fixed service inefficiencies leading to 22% reduction in CPU utilization and estimated $6.5M annual savings in compute resource costs",
         "Serve as Primary RDS Postgres On-Call for Sev2+ incidents (~20/month), handling live customer-impacting outages including global incidents from US-EAST-1",

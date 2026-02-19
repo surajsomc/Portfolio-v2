@@ -82,7 +82,7 @@ export function Sidebar() {
           Software Engineer @ AWS (RDS/Aurora)
         </p>
         <p className="text-[0.95rem] text-muted-foreground leading-relaxed max-w-[340px] mb-10">
-          Building scalable backend systems, diving deep into PostgreSQL internals, and shipping infrastructure that powers millions of workloads.
+          I love building backend systems, diving deep into PostgreSQL internals, and working on infrastructure problems that keep me up at night.
         </p>
 
         {/* Resume download */}
